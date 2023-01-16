@@ -1,4 +1,4 @@
-This is the plotr wiki!
+This is the PlotR wiki!
 
 Please take your time and read these instructions carefully.
 
