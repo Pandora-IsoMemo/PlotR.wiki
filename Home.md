@@ -1,4 +1,4 @@
-Welcome to the plotr wiki!
+Welcome to the PlotR wiki!
 
 You can access the App via https://isomemoapp.com/app/plotr-beta
  
