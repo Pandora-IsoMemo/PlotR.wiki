@@ -1,7 +1,5 @@
 Welcome to the PlotR wiki!
 
-You can access the App via https://isomemoapp.com/app/plotr-beta
-
 To access the Application you have two options:
 
 1. You can access the Web App [this may be slow] via:
